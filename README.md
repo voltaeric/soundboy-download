@@ -1,29 +1,216 @@
 <p align="center">
-  <img src="logo.png" alt="Soundboy logo: headphones with a big grin" width="240">
+  <img src="assets/splash/logo-full.png" alt="Soundboy logo: headphones with a big grin" width="280">
 </p>
 
 <h1 align="center">Soundboy</h1>
 
-<p align="center"><b>An audio player for collectors and audiophiles who want to know what they own.</b></p>
+<p align="center"><b>The player your collection has been waiting for.</b><br>
+For audiophiles, crate diggers and sound collectors on macOS.</p>
 
 <p align="center"><a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg"><b>⬇ Download Soundboy for Mac</b></a></p>
 
-Follow the writers, mixing engineers and mastering studios that link your records, read Wikipedia beside what's playing, and clip what you learn to Obsidian. Gapless playback, ReplayGain, VST3 plug-ins, a full set of analyzers, smart playlists and more.
+---
 
-## Install
+You didn't spend years building that library to have it flattened into a feed. Soundboy is an audio player for collectors and audiophiles who want to **know what they own**: who wrote it, who mixed it, where it was mastered, and which records on your shelves are quietly related.
 
-You need an **Apple Silicon Mac** (M1 or later) with macOS 11 or later.
+Every file stays where you put it. Every name is a door.
 
-1. Open `Soundboy.dmg` and drag Soundboy to Applications.
-2. Open it. macOS will block it, because this early build isn't notarised by Apple.
-3. Go to **System Settings → Privacy & Security** and choose **Open Anyway**.
+<p align="center"><img src="docs/screenshots/home.png" alt="Home page with recently played and recently added music" width="100%"></p>
+<p align="center"><sub><b>Home.</b> What you played lately, what just landed in your library and what people you follow on SoundCloud have posted.</sub></p>
 
-## Keys
+## Know your collection
 
-Playing your own files needs no account. Some online features use your own free or paid keys, added in **Preferences → Services**.
+Two records can sit years and genres apart and still share a writer, a mixing engineer or a mastering studio. Once you know the names, you start to hear why certain records sound the way they do, and where to dig next.
 
-## This is an early build
+**Graphs** draws your library as a web you can move around, built from Discogs and MusicBrainz credits:
 
-Expect rough edges, and keep a backup of your music and library.
+- **Who wrote it, who produced it, who recorded, mixed and mastered it**
+- **The studios** where it was recorded, mixed and mastered, and the labels that released it
+- **Musicians, remixers, groups and other names** an artist goes by
+- **Switch each kind of link on or off**, search a name for a close-up, and hover to follow the threads
+- **Explore** outwards from an artist to their releases, their labels' other artists, and the other work of their writers, producers and engineers, whether you own it or not
 
-© 2026. All rights reserved. Third-party libraries keep their own licences.
+<p align="center"><img src="docs/screenshots/graphs.png" alt="Graph of credits around Aphex Twin, linked to labels, writers and engineers" width="100%"></p>
+<p align="center"><sub><b>Aphex Twin, up close.</b> Writers, producers, engineers and labels, and the other artists they lead to.</sub></p>
+
+Credits come with a free Discogs token, and are only as complete as what Discogs and MusicBrainz know about a record.
+
+## Wiki at a touch, notes that last
+
+Wikipedia sits beside whatever is playing, with the artists, albums and songs from your own library picked out to click.
+
+- **Clip a whole article** to your Obsidian vault
+- **Or just the good parts:** drag across text, hold ⌘ to keep each highlight, then press **Clip highlights**
+- **Lyric lines** and news stories clip the same way
+- Notes are plain Markdown, so what you learn about your records stays yours
+
+<p align="center"><img src="docs/screenshots/clip-to-obsidian.png" alt="Highlighted passages in a Wikipedia article with a Clip highlights button" width="100%"></p>
+<p align="center"><sub><b>Highlight, then clip.</b> Several passages go to Obsidian in one press.</sub></p>
+
+## Sound first
+
+- **Automatic sample rate and bit depth**, so your output device follows the song
+- **Hog mode** for exclusive use of your DAC, and a choice of output device
+- **Gapless playback** and **ReplayGain** by track or by album
+- **VST3 plug-ins** in their own windows, with a chain you reorder by dragging
+- **Equalizer** up to 31 bands, with presets and a bypass
+- **Scope, rolling view, waveform, spectrum, spectrogram, meters and vectorscope**, open together and dragged into the order you like
+- **A–B looping** on the waveform, with zoom, and export of any selection to a new file
+- **Record what's playing** with one button
+
+<p align="center"><img src="docs/screenshots/analyzers.png" alt="Meters, scope, waveform, spectrum, spectrogram and vectorscope running together" width="100%"></p>
+<p align="center"><sub><b>Every analyzer at once.</b> Meters, scope, rolling view, waveform, spectrum and spectrogram, with a vectorscope showing the stereo image.</sub></p>
+
+<p align="center"><img src="docs/screenshots/vst-plugin.png" alt="A VST3 limiter open over the analyzers" width="100%"></p>
+<p align="center"><sub><b>Your plug-ins, in the player.</b> Ozone 12 Unlimiter open in its own window while the meters follow the track.</sub></p>
+
+<p align="center"><img src="docs/screenshots/sample-loop.png" alt="An A to B loop selected on the waveform above a folder of samples" width="100%"></p>
+<p align="center"><sub><b>Loop to the millisecond.</b> Drag an A–B selection on the waveform, above a sample folder kept apart from your music.</sub></p>
+
+<p align="center"><img src="docs/screenshots/recording.png" alt="Recording while the loop plays" width="60%"></p>
+<p align="center"><sub><b>Catch it.</b> One red button records what is playing, loop and all.</sub></p>
+
+## A library built for collectors
+
+- A fast song table with the columns you choose, a Genre / Artist / Album browser and an album art grid
+- **Smart playlists** with rules on tags, plays, rating, country, dates, favourites and folder; playlist folders, pins, colours and icons
+- **Favourites** in eight colours with your own symbols, plus half-star ratings
+- **Tag tools:** edit one song or many, find and replace with a preview, find duplicates, repair and complete tags
+- **Your files stay put.** Songs are added where they are, and you can tell Soundboy never to write to them
+- **Watched folders** and a **monthly intake** that files new music into dated folders, with undo
+- **Locate File** finds moved music, and fixes the rest of the list with it
+- Import from Swinsian, iTunes, Music or playlist files; export your library and playlists
+- Convert audio to other formats
+- **Back up and restore** your library data and settings
+
+<p align="center"><img src="docs/screenshots/library-meters.png" alt="Library with album art grid, level meters and the Wikipedia panel" width="100%"></p>
+<p align="center"><sub><b>The library.</b> Album art grid and song table, level meters on top, and the artist’s Wikipedia page with mentions from your own collection.</sub></p>
+
+## Shelves for everything else
+
+- **Audiobooks** as a shelf of covers that remembers where you stopped
+- **Sample folders** kept apart from your music, with a waveform for every file
+- **Your own recordings**, sorted into groups and stages from sketch to release, with a spreadsheet template for import and export
+
+<p align="center"><img src="docs/screenshots/studio.png" alt="Recordings page sorted into productions, reworks and sets by stage" width="100%"></p>
+<p align="center"><sub><b>Your studio shelf.</b> Thousands of your own tracks sorted by stage, under whatever name you give the page.</sub></p>
+
+<p align="center"><img src="docs/screenshots/audiobooks.png" alt="Audiobooks as a shelf of covers" width="75%"></p>
+<p align="center"><sub><b>Audiobooks.</b> Covers, part counts and running time, as a shelf or a list.</sub></p>
+
+## Liner notes, everywhere
+
+- **Discogs:** members, profile, label, catalogue number, format and track list beside the song
+- **Similar artists** from Deezer, ListenBrainz, Last.fm or Discogs, starting with the ones in your own collection
+- **Lyrics** from your files or lrclib.net, lit line by line when timings exist
+
+<table><tr>
+<td width="50%" valign="top"><img src="docs/screenshots/discogs.png" alt="Discogs panel for The Durutti Column" width="100%"><br><sub><b>Discogs.</b> The artist and the exact release.</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/similar-artists.png" alt="Similar artists panel" width="100%"><br><sub><b>Similar.</b> What you own first, then new names to play.</sub></td>
+</tr></table>
+
+<p align="center"><img src="docs/screenshots/lyrics.png" alt="Lyrics panel beside the song list" width="100%"></p>
+<p align="center"><sub><b>Lyrics.</b> A panel that slides out beside your library; ⌘-click a line to keep it.</sub></p>
+
+## Dig deeper
+
+- **TubeDigger:** pull up a random, obscure record by genre, style, year and country
+- **Bandcamp:** play your purchases, streamed or from the files you already have
+- **SoundCloud:** likes, playlists, search and what's new from people you follow
+- **Wantlist:** releases you're hunting, with release days, shops and the artists and labels you follow
+- **News:** coming releases from your artists and stories from music feeds
+
+<p align="center"><img src="docs/screenshots/tubedigger.png" alt="TubeDigger playing an obscure 1977 record with genre, style, year and view filters" width="100%"></p>
+<p align="center"><sub><b>TubeDigger.</b> Filter by genre, style, region, year and view count, press Shuffle, and keep what you love.</sub></p>
+
+<p align="center"><img src="docs/screenshots/bandcamp.png" alt="Bandcamp purchases with the Discogs panel" width="100%"></p>
+<p align="center"><sub><b>Bandcamp.</b> Your collection, marked when it is already on this Mac.</sub></p>
+
+<p align="center"><img src="docs/screenshots/soundcloud.png" alt="SoundCloud tracks from followed accounts with a Wikipedia panel" width="100%"></p>
+<p align="center"><sub><b>SoundCloud.</b> New from people you follow, with the label’s story alongside.</sub></p>
+
+<p align="center"><img src="docs/screenshots/wantlist.png" alt="Wantlist with release dates and Bandcamp wishlist items" width="100%"></p>
+<p align="center"><sub><b>Wantlist.</b> Coming, out now, or still to find.</sub></p>
+
+<p align="center"><img src="docs/screenshots/home-news.png" alt="New releases from your artists and music news" width="100%"></p>
+<p align="center"><sub><b>News that knows your shelves.</b> Coming releases from your artists, then stories marked when they touch your wantlist, hearts or ratings.</sub></p>
+
+## See the shape of it
+
+- **Stats:** hours, genres and countries, what you've never played, forgotten favourites, and the hours of the day you listen
+- **Genre map:** every genre as a bubble, bright if you've played it; click one to filter your library
+- **World map and globe:** where your music comes from; click a country to list it
+
+<p align="center"><img src="docs/screenshots/stats.png" alt="Library statistics with time to hear it all, never played and a listening clock" width="100%"></p>
+<p align="center"><sub><b>Honest numbers.</b> How long it would take to hear everything, and what is still waiting.</sub></p>
+
+<p align="center"><img src="docs/screenshots/genre-map.png" alt="Genre bubble map with top genres and countries" width="100%"></p>
+<p align="center"><sub><b>Genre map.</b> The whole library at a glance.</sub></p>
+
+<table><tr>
+<td width="50%" valign="top"><img src="docs/screenshots/world-map.png" alt="Flat world map shaded by music per country" width="100%"><br><sub><b>Flat map.</b></sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/globe.png" alt="Globe shaded by music per country" width="100%"><br><sub><b>Globe.</b></sub></td>
+</tr></table>
+
+## Always something on
+
+- **Internet radio** through the same player and effects, with a station finder and similar stations
+- **Podcasts:** subscribe, discover, download, and track what you've heard
+- **Internet Archive:** live recordings, 78s, netlabels and old-time radio
+- **Freesound:** search millions of sounds, see the licence, preview and download
+
+<p align="center"><img src="docs/screenshots/radio.png" alt="Internet radio with similar stations listed" width="100%"></p>
+<p align="center"><sub><b>Radio.</b> One station leads to the next.</sub></p>
+
+<p align="center"><img src="docs/screenshots/podcasts.png" alt="Grid of podcast subscriptions" width="75%"></p>
+<p align="center"><sub><b>Podcasts.</b> Your subscriptions, with what is waiting on each.</sub></p>
+
+<table><tr>
+<td width="50%" valign="top"><img src="docs/screenshots/internet-archive.png" alt="Internet Archive collections" width="100%"><br><sub><b>Internet Archive.</b> Millions of public and freely shared recordings.</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/freesound.png" alt="Freesound search results" width="100%"><br><sub><b>Freesound.</b> Samples and field recordings, licence on every row.</sub></td>
+</tr></table>
+
+## Made for the keyboard
+
+Space plays and pauses, ⌘F finds, ⌘D favourites, ⌘1 to ⌘9 jump between pages. Every menu shortcut can be changed, and play, skip and volume work from any app, along with your media keys.
+
+Some online features need your own account, key or token: see [Keys and sign-ins](#keys-and-sign-ins).
+
+## Keys and sign-ins
+
+Playing your own files needs none of these. Add the ones you want in **Preferences → Services**. API keys, tokens and passwords are kept in the macOS Keychain.
+
+| Service | What it unlocks | What you need | Where to get it | Cost |
+|---|---|---|---|---|
+| **Discogs** | Credit graphs, the Discogs panel, TubeDigger | Personal access token | [Discogs → Settings → Developers](https://www.discogs.com/settings/developers) → **Generate new token** | Free |
+| **MusicBrainz** | More credits: who mixed, mastered and recorded | No key, only a contact e-mail or web address | Type it into Preferences | Free |
+| **Obsidian** | Clipping articles, highlights and lyrics | No key, only your vault folder | [obsidian.md](https://obsidian.md) | Free |
+| **Last.fm** | Similar artists, scrobbling | API key, plus the shared secret for scrobbling | [Create API account](https://www.last.fm/api/account/create) | Needs Last.fm Pro for a new key (since 1 December 2026) |
+| **YouTube** | Views and channel details in TubeDigger, playlist import | API key with **YouTube Data API v3** switched on | [Google Cloud console](https://console.cloud.google.com/apis/library/youtube.googleapis.com) | Free within Google's quota |
+| **Freesound** | Searching and previewing sounds | API key | [Apply for an API key](https://freesound.org/apiv2/apply/) | Free |
+| | Saving original files | Also the Client ID, with the callback URL below | Same page | Free |
+| **SoundCloud** | Likes, playlists, follows and search | Client ID and Client Secret, with the redirect URI below | [Your apps](https://soundcloud.com/you/apps) | Needs an [Artist Pro](https://developers.soundcloud.com/docs/api/register-app) subscription |
+| **Bandcamp** | Playing your purchases | Subsonic user name and password (not your normal login) | bandcamp.com → **Fan Settings → Subsonic** | Free account |
+| **slskd** | Sending a TubeDigger find to your own Soulseek search | Address of your slskd and a `readwrite` API key | `web.authentication.api_keys` in [slskd](https://github.com/slskd/slskd)'s config | Free |
+
+For **Freesound** and **SoundCloud**, enter this as the callback or redirect address, exactly:
+
+```
+http://127.0.0.1:8919/callback
+```
+
+**No key needed:** Wikipedia and Wikidata, ListenBrainz, Deezer, Apple's podcast directory, Radio Browser, Internet Archive and LRCLIB lyrics.
+
+Last.fm scrobbling, YouTube playlist import and slskd have not yet been checked against the real services.
+
+## Download
+
+[Download `Soundboy.dmg`](https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg), open it and drag Soundboy to Applications. You need an **Apple Silicon Mac** (M1 or later) with macOS 11 or later.
+
+The app isn't notarised by Apple yet, so macOS blocks it the first time. Try to open it, then go to **System Settings → Privacy & Security** and choose **Open Anyway**.
+
+This is an early build. Expect rough edges, and keep a backup of your music and library.
+
+## Licence
+
+All rights reserved. Third-party libraries keep their own licences.
