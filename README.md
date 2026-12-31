@@ -208,7 +208,7 @@ Last.fm scrobbling, YouTube playlist import and slskd have not yet been checked 
 
 ## Download
 
-This is version 0.2.0. A new install opens on a welcome wizard that brings in your library or music folders, then walks through the services above, all of them optional.
+This is version 0.2.1. A new install opens on a welcome wizard that brings in your library or music folders, then walks through the services above, all of them optional.
 
 ### Mac
 
@@ -216,7 +216,7 @@ This is version 0.2.0. A new install opens on a welcome wizard that brings in yo
 
 The app isn't notarised by Apple yet, so macOS blocks it the first time. Try to open it, then go to **System Settings → Privacy & Security** and choose **Open Anyway**. On older versions of macOS this is **System Preferences → Security & Privacy**.
 
-On older Macs some things are off: TubeDigger needs macOS 10.15 or later, and media keys need 10.12.2 or later. The Settings window can be slow on older Intel Macs.
+On older Macs some things are off: TubeDigger needs macOS 10.15 or later, and media keys need 10.12.2 or later.
 
 ### Windows
 
