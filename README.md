@@ -4,19 +4,19 @@
 
 <h1 align="center">Soundboy</h1>
 
-<p align="center"><b>The player your collection has been waiting for.</b><br>
-For audiophiles, crate diggers and sound collectors on macOS.</p>
+<p align="center"><b>An audio first player that your collection has been waiting for.</b><br>
+For audiophiles, diggers, sound collectors and musicologists with a theoretical bent.</p>
 
 <p align="center"><a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg"><b>⬇ Download Soundboy for Mac</b></a></p>
 
 ---
 
-You didn't spend years building that library to have it flattened into a feed. Soundboy is an audio player for collectors and audiophiles who want to **know what they own**: who wrote it, who mixed it, where it was mastered, and which records on your shelves are quietly related.
+I've spent years collecting music in both physical and digital forms. Sampling, field recording, recording in my studio, mixing and producing music and over the years, I have built up a colossal library of sounds. Soundboy is my solution to helping me better know my immense music collection. With automated organisational tools that help me explore who wrote it, who mixed it, where it was mastered, and which records on my shelves are quietly related.
 
-Every file stays where you put it. Every name is a door.
+Soundboy is mainly a local first player. It does not stream from Spotify, Tidal & most other services.
 
 <p align="center"><img src="docs/screenshots/home.png" alt="Home page with recently played and recently added music" width="100%"></p>
-<p align="center"><sub><b>Home.</b> What you played lately, what just landed in your library and what people you follow on SoundCloud have posted.</sub></p>
+<p align="center"><sub><b>Home.</b> A customizable homepage to show you at a glance what you played lately, what just landed in your library and what artists you follow on SoundCloud/Bandcamp have posted.</sub></p>
 
 ## Know your collection
 
@@ -31,29 +31,29 @@ Two records can sit years and genres apart and still share a writer, a mixing en
 - **Explore** outwards from an artist to their releases, their labels' other artists, and the other work of their writers, producers and engineers, whether you own it or not
 
 <p align="center"><img src="docs/screenshots/graphs.png" alt="Graph of credits around Aphex Twin, linked to labels, writers and engineers" width="100%"></p>
-<p align="center"><sub><b>Aphex Twin, up close.</b> Writers, producers, engineers and labels, and the other artists they lead to.</sub></p>
+<p align="center"><sub><b>Aphex Twin, up close.</b> See connections both on & off your disk with Writers, producers, engineers and labels, and the other artists they lead to.</sub></p>
 
 Credits come with a free Discogs token, and are only as complete as what Discogs and MusicBrainz know about a record.
 
 ## Wiki at a touch, notes that last
 
-Wikipedia sits beside whatever is playing, with the artists, albums and songs from your own library picked out to click.
+Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside whatever is playing, with the artists, albums and songs from your own library picked out to click. Find similar artists & recommendations fast, play previews and get linked quickly to Soundcloud, Bandcamp, Boomkat & Bleep.
 
-- **Clip a whole article** to your Obsidian vault
+- **Built in Obsidian integration** Clip a whole article to your Obsidian vault
 - **Or just the good parts:** drag across text, hold ⌘ to keep each highlight, then press **Clip highlights**
 - **Lyric lines** and news stories clip the same way
-- Notes are plain Markdown, so what you learn about your records stays yours
+- Notes are plain Markdown & saved locally.
 
 <p align="center"><img src="docs/screenshots/clip-to-obsidian.png" alt="Highlighted passages in a Wikipedia article with a Clip highlights button" width="100%"></p>
 <p align="center"><sub><b>Highlight, then clip.</b> Several passages go to Obsidian in one press.</sub></p>
 
 ## Sound first
 
-- **Automatic sample rate and bit depth**, so your output device follows the song
+- **Automatic sample rate and bit depth**, so your output device follows the music
 - **Hog mode** for exclusive use of your DAC, and a choice of output device
 - **Gapless playback** and **ReplayGain** by track or by album
 - **VST3 plug-ins** in their own windows, with a chain you reorder by dragging
-- **Equalizer** up to 31 bands, with presets and a bypass
+- **Built in EQ** up to 31 bands, with presets and a bypass
 - **Scope, rolling view, waveform, spectrum, spectrogram, meters and vectorscope**, open together and dragged into the order you like
 - **A–B looping** on the waveform, with zoom, and export of any selection to a new file
 - **Record what's playing** with one button
