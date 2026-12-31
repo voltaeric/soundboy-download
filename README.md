@@ -7,11 +7,14 @@
 <p align="center"><b>An audio first player that your collection has been waiting for.</b><br>
 For audiophiles, diggers, sound collectors and musicologists with a theoretical bent.</p>
 
-<p align="center"><a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg"><b>⬇ Download Soundboy for Mac</b></a></p>
+<p align="center"><a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg"><b>⬇ Download Soundboy for Mac</b></a> &nbsp;·&nbsp; <a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy-Setup.exe"><b>⬇ Download Soundboy for Windows</b></a></p>
 
 ---
 
 I've spent years collecting music in both physical and digital forms. Sampling, field recording, recording in my studio, mixing and producing music and over the years, I have built up a colossal library of sounds. Soundboy is my solution to helping me better know my immense music collection. With automated organisational tools that help me explore who wrote it, who mixed it, where it was mastered, and which records on my shelves are quietly related.
+And working across different operating systems Soundboy is also my solution to being able to access & manage my collection seamlessly.
+
+Soundboy is very much inspired by Swinsian, iTunes V10 & Musicat.
 
 Soundboy is mainly a local first player. It does not stream from Spotify, Tidal & most other services.
 
@@ -40,7 +43,7 @@ Credits come with a free Discogs token, and are only as complete as what Discogs
 Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside whatever is playing, with the artists, albums and songs from your own library picked out to click. Find similar artists & recommendations fast, play previews and get linked quickly to Soundcloud, Bandcamp, Boomkat & Bleep.
 
 - **Built in Obsidian integration** Clip a whole article to your Obsidian vault
-- **Or just the good parts:** drag across text, hold ⌘ to keep each highlight, then press **Clip highlights**
+- **Or just the good parts:** drag across text, hold ⌘ (Ctrl on Windows) to keep each highlight, then press **Clip highlights**
 - **Lyric lines** and news stories clip the same way
 - Notes are plain Markdown & saved locally.
 
@@ -110,7 +113,7 @@ Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside wh
 </tr></table>
 
 <p align="center"><img src="docs/screenshots/lyrics.png" alt="Lyrics panel beside the song list" width="100%"></p>
-<p align="center"><sub><b>Lyrics.</b> A panel that slides out beside your library; ⌘-click a line to keep it.</sub></p>
+<p align="center"><sub><b>Lyrics.</b> A panel that slides out beside your library; ⌘-click (Ctrl-click on Windows) a line to keep it.</sub></p>
 
 ## Dig deeper
 
@@ -124,7 +127,7 @@ Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside wh
 <p align="center"><sub><b>TubeDigger.</b> Filter by genre, style, region, year and view count, press Shuffle, and keep what you love.</sub></p>
 
 <p align="center"><img src="docs/screenshots/bandcamp.png" alt="Bandcamp purchases with the Discogs panel" width="100%"></p>
-<p align="center"><sub><b>Bandcamp.</b> Your collection, marked when it is already on this Mac.</sub></p>
+<p align="center"><sub><b>Bandcamp.</b> Your collection, marked when it is already on your computer.</sub></p>
 
 <p align="center"><img src="docs/screenshots/soundcloud.png" alt="SoundCloud tracks from followed accounts with a Wikipedia panel" width="100%"></p>
 <p align="center"><sub><b>SoundCloud.</b> New from people you follow, with the label’s story alongside.</sub></p>
@@ -172,13 +175,13 @@ Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside wh
 
 ## Made for the keyboard
 
-Space plays and pauses, ⌘F finds, ⌘D favourites, ⌘1 to ⌘9 jump between pages. Every menu shortcut can be changed, and play, skip and volume work from any app, along with your media keys.
+Space plays and pauses, ⌘F finds, ⌘D favourites, ⌘1 to ⌘9 jump between pages (on Windows, use Ctrl in place of ⌘). Every menu shortcut can be changed, and play, skip and volume work from any app, along with your media keys.
 
 Some online features need your own account, key or token: see [Keys and sign-ins](#keys-and-sign-ins).
 
 ## Keys and sign-ins
 
-Playing your own files needs none of these. Add the ones you want in **Preferences → Services**. API keys, tokens and passwords are kept in the macOS Keychain.
+Playing your own files needs none of these. Add the ones you want in **Preferences → Services**, or one page at a time in the welcome wizard (**Help → Onboarding Wizard**). API keys, tokens and passwords are kept in the macOS Keychain, or in Windows Credential Manager on a PC.
 
 | Service | What it unlocks | What you need | Where to get it | Cost |
 |---|---|---|---|---|
@@ -205,9 +208,21 @@ Last.fm scrobbling, YouTube playlist import and slskd have not yet been checked 
 
 ## Download
 
+This is version 0.1.0. A new install opens on a welcome wizard that brings in your library or music folders, then walks through the services above, all of them optional.
+
+### Mac
+
 [Download `Soundboy.dmg`](https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg), open it and drag Soundboy to Applications. You need an **Apple Silicon Mac** (M1 or later) with macOS 11 or later.
 
 The app isn't notarised by Apple yet, so macOS blocks it the first time. Try to open it, then go to **System Settings → Privacy & Security** and choose **Open Anyway**.
+
+### Windows
+
+[Download `Soundboy-Setup.exe`](https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy-Setup.exe) and run it. You need a **64-bit Windows 10 or 11 PC** (Arm PCs are untested). It installs for your own account, so no administrator password is needed.
+
+The installer isn't signed yet, so Windows may warn you the first time. Choose **More info**, then **Run anyway**.
+
+TubeDigger's video player uses Microsoft's WebView2 runtime, which Windows 11 normally has already. Exporting to AAC or Apple Lossless also needs [ffmpeg](https://ffmpeg.org): tick it in the installer, or skip it if you don't use those formats.
 
 This is an early build. Expect rough edges, and keep a backup of your music and library.
 
