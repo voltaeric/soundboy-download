@@ -7,6 +7,9 @@
 <p align="center"><b>An audio first player that your collection has been waiting for.</b><br>
 For audiophiles, diggers, sound collectors and musicologists with a theoretical bent.</p>
 
+<p align="center">A cross-platform audio player for <b>Mac, Windows, Android &amp; iOS</b>.<br>
+<sub>Phones play from the library on your computer: <a href="#soundboy-on-your-phone">see how to pair one</a>.</sub></p>
+
 <p align="center"><a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg"><b>⬇ Download Soundboy for Mac</b></a> &nbsp;·&nbsp; <a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy-Setup.exe"><b>⬇ Download Soundboy for Windows</b></a></p>
 
 ---
