@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/splash/logo-full.png" alt="Soundboy logo: headphones with a big grin" width="280">
+  <img src="assets/splash/logo-animated.webp" alt="Soundboy logo: headphones with a big grin, glitching" width="280">
 </p>
 
 <h1 align="center">Soundboy</h1>
