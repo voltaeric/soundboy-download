@@ -19,7 +19,7 @@ And working across different operating systems Soundboy is also my solution to b
 
 Soundboy is mainly a local first player. It does not stream from Spotify, Tidal & most other services.
 
-<p align="center"><img src="docs/screenshots/home.png" alt="Home page with recently played and recently added music" width="100%"></p>
+<p align="center"><img src="docs/screenshots/home.webp" alt="Home page with recently played and recently added music" width="100%"></p>
 <p align="center"><sub><b>Home.</b> A customizable homepage to show you at a glance what you played lately, what just landed in your library and what artists you follow on SoundCloud/Bandcamp have posted.</sub></p>
 
 ## Know your collection
@@ -34,7 +34,7 @@ Two records can sit years and genres apart and still share a writer, a mixing en
 - **Switch each kind of link on or off**, search a name for a close-up, and hover to follow the threads
 - **Explore** outwards from an artist to their releases, their labels' other artists, and the other work of their writers, producers and engineers, whether you own it or not
 
-<p align="center"><img src="docs/screenshots/graphs.png" alt="Graph of credits around Aphex Twin, linked to labels, writers and engineers" width="100%"></p>
+<p align="center"><img src="docs/screenshots/graphs.webp" alt="Graph of credits around Aphex Twin, linked to labels, writers and engineers" width="100%"></p>
 <p align="center"><sub><b>Aphex Twin, up close.</b> See connections both on & off your disk with Writers, producers, engineers and labels, and the other artists they lead to.</sub></p>
 
 Credits come with a free Discogs token, and are only as complete as what Discogs and MusicBrainz know about a record.
@@ -48,7 +48,7 @@ Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside wh
 - **Lyric lines** and news stories clip the same way
 - Notes are plain Markdown & saved locally.
 
-<p align="center"><img src="docs/screenshots/clip-to-obsidian.png" alt="Highlighted passages in a Wikipedia article with a Clip highlights button" width="100%"></p>
+<p align="center"><img src="docs/screenshots/clip-to-obsidian.webp" alt="Highlighted passages in a Wikipedia article with a Clip highlights button" width="100%"></p>
 <p align="center"><sub><b>Highlight, then clip.</b> Several passages go to Obsidian in one press.</sub></p>
 
 ## Sound first
@@ -62,16 +62,16 @@ Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside wh
 - **A–B looping** on the waveform, with zoom, and export of any selection to a new file
 - **Record what's playing** with one button
 
-<p align="center"><img src="docs/screenshots/analyzers.png" alt="Meters, scope, waveform, spectrum, spectrogram and vectorscope running together" width="100%"></p>
+<p align="center"><img src="docs/screenshots/analyzers.webp" alt="Meters, scope, waveform, spectrum, spectrogram and vectorscope running together" width="100%"></p>
 <p align="center"><sub><b>Every analyzer at once.</b> Meters, scope, rolling view, waveform, spectrum and spectrogram, with a vectorscope showing the stereo image.</sub></p>
 
-<p align="center"><img src="docs/screenshots/vst-plugin.png" alt="A VST3 limiter open over the analyzers" width="100%"></p>
+<p align="center"><img src="docs/screenshots/vst-plugin.webp" alt="A VST3 limiter open over the analyzers" width="100%"></p>
 <p align="center"><sub><b>Your plug-ins, in the player.</b> Ozone 12 Unlimiter open in its own window while the meters follow the track.</sub></p>
 
-<p align="center"><img src="docs/screenshots/sample-loop.png" alt="An A to B loop selected on the waveform above a folder of samples" width="100%"></p>
+<p align="center"><img src="docs/screenshots/sample-loop.webp" alt="An A to B loop selected on the waveform above a folder of samples" width="100%"></p>
 <p align="center"><sub><b>Loop to the millisecond.</b> Drag an A–B selection on the waveform, above a sample folder kept apart from your music.</sub></p>
 
-<p align="center"><img src="docs/screenshots/recording.png" alt="Recording while the loop plays" width="60%"></p>
+<p align="center"><img src="docs/screenshots/recording.webp" alt="Recording while the loop plays" width="60%"></p>
 <p align="center"><sub><b>Catch it.</b> One red button records what is playing, loop and all.</sub></p>
 
 ## Soundboy on your phone
@@ -84,9 +84,9 @@ Scan a QR code and your phone plays from the library on your computer. There is 
 - **Lyrics, waveform tools, TubeDigger, SoundCloud and Bandcamp** work there too, using the sign-ins on your computer
 
 <table><tr>
-<td width="33%" valign="top"><img src="docs/screenshots/phone-pairing.png" alt="Soundboy's Devices settings with a pairing code and a QR code" width="100%"><br><sub><b>Pair.</b> Scan the code in Soundboy's settings. (The one pictured is an example.)</sub></td>
-<td width="33%" valign="top"><img src="docs/screenshots/phone-playlists.jpg" alt="Playlists shown as covers on a phone" width="100%"><br><sub><b>Browse.</b> Your playlists, with covers from the songs in them.</sub></td>
-<td width="33%" valign="top"><img src="docs/screenshots/phone-player.jpg" alt="The phone player with meters, scope, rolling view and spectrum" width="100%"><br><sub><b>Play.</b> Meters, scope and spectrum, in your pocket.</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/phone-pairing.webp" alt="Soundboy's Devices settings with a pairing code and a QR code" width="100%"><br><sub><b>Pair.</b> Scan the code in Soundboy's settings. (The one pictured is an example.)</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/phone-playlists.webp" alt="Playlists shown as covers on a phone" width="100%"><br><sub><b>Browse.</b> Your playlists, with covers from the songs in them.</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/phone-player.webp" alt="The phone player with meters, scope, rolling view and spectrum" width="100%"><br><sub><b>Play.</b> Meters, scope and spectrum, in your pocket.</sub></td>
 </tr></table>
 
 **To pair a phone**
@@ -113,7 +113,7 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 - Convert audio to other formats
 - **Automatic backups** of your library data and settings while Soundboy is open, and one before each new version first opens your library
 
-<p align="center"><img src="docs/screenshots/library-meters.png" alt="Library with album art grid, level meters and the Wikipedia panel" width="100%"></p>
+<p align="center"><img src="docs/screenshots/library-meters.webp" alt="Library with album art grid, level meters and the Wikipedia panel" width="100%"></p>
 <p align="center"><sub><b>The library.</b> Album art grid and song table, level meters on top, and the artist’s Wikipedia page with mentions from your own collection.</sub></p>
 
 ## Shelves for everything else
@@ -122,10 +122,10 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 - **Sample folders** kept apart from your music, with a waveform for every file
 - **Your own recordings**, sorted into groups and stages from sketch to release, with a spreadsheet template for import and export
 
-<p align="center"><img src="docs/screenshots/studio.png" alt="Recordings page sorted into productions, reworks and sets by stage" width="100%"></p>
+<p align="center"><img src="docs/screenshots/studio.webp" alt="Recordings page sorted into productions, reworks and sets by stage" width="100%"></p>
 <p align="center"><sub><b>Your studio shelf.</b> Thousands of your own tracks sorted by stage, under whatever name you give the page.</sub></p>
 
-<p align="center"><img src="docs/screenshots/audiobooks.png" alt="Audiobooks as a shelf of covers" width="75%"></p>
+<p align="center"><img src="docs/screenshots/audiobooks.webp" alt="Audiobooks as a shelf of covers" width="75%"></p>
 <p align="center"><sub><b>Audiobooks.</b> Covers, part counts and running time, as a shelf or a list.</sub></p>
 
 ## Liner notes, everywhere
@@ -135,11 +135,11 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 - **Lyrics** from your files or lrclib.net, lit line by line when timings exist
 
 <table><tr>
-<td width="50%" valign="top"><img src="docs/screenshots/discogs.png" alt="Discogs panel for The Durutti Column" width="100%"><br><sub><b>Discogs.</b> The artist and the exact release.</sub></td>
-<td width="50%" valign="top"><img src="docs/screenshots/similar-artists.png" alt="Similar artists panel" width="100%"><br><sub><b>Similar.</b> What you own first, then new names to play.</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/discogs.webp" alt="Discogs panel for The Durutti Column" width="100%"><br><sub><b>Discogs.</b> The artist and the exact release.</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/similar-artists.webp" alt="Similar artists panel" width="100%"><br><sub><b>Similar.</b> What you own first, then new names to play.</sub></td>
 </tr></table>
 
-<p align="center"><img src="docs/screenshots/lyrics.png" alt="Lyrics panel beside the song list" width="100%"></p>
+<p align="center"><img src="docs/screenshots/lyrics.webp" alt="Lyrics panel beside the song list" width="100%"></p>
 <p align="center"><sub><b>Lyrics.</b> A panel that slides out beside your library; ⌘-click (Ctrl-click on Windows) a line to keep it.</sub></p>
 
 ## Dig deeper
@@ -150,19 +150,19 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 - **Wantlist:** releases you're hunting, with release days, shops and the artists and labels you follow
 - **News:** coming releases from your artists and stories from music feeds
 
-<p align="center"><img src="docs/screenshots/tubedigger.png" alt="TubeDigger playing an obscure 1977 record with genre, style, year and view filters" width="100%"></p>
+<p align="center"><img src="docs/screenshots/tubedigger.webp" alt="TubeDigger playing an obscure 1977 record with genre, style, year and view filters" width="100%"></p>
 <p align="center"><sub><b>TubeDigger.</b> Filter by genre, style, region, year and view count, press Shuffle, and keep what you love.</sub></p>
 
-<p align="center"><img src="docs/screenshots/bandcamp.png" alt="Bandcamp purchases with the Discogs panel" width="100%"></p>
+<p align="center"><img src="docs/screenshots/bandcamp.webp" alt="Bandcamp purchases with the Discogs panel" width="100%"></p>
 <p align="center"><sub><b>Bandcamp.</b> Your collection, marked when it is already on your computer.</sub></p>
 
-<p align="center"><img src="docs/screenshots/soundcloud.png" alt="SoundCloud tracks from followed accounts with a Wikipedia panel" width="100%"></p>
+<p align="center"><img src="docs/screenshots/soundcloud.webp" alt="SoundCloud tracks from followed accounts with a Wikipedia panel" width="100%"></p>
 <p align="center"><sub><b>SoundCloud.</b> New from people you follow, with the label’s story alongside.</sub></p>
 
-<p align="center"><img src="docs/screenshots/wantlist.png" alt="Wantlist with release dates and Bandcamp wishlist items" width="100%"></p>
+<p align="center"><img src="docs/screenshots/wantlist.webp" alt="Wantlist with release dates and Bandcamp wishlist items" width="100%"></p>
 <p align="center"><sub><b>Wantlist.</b> Coming, out now, or still to find.</sub></p>
 
-<p align="center"><img src="docs/screenshots/home-news.png" alt="New releases from your artists and music news" width="100%"></p>
+<p align="center"><img src="docs/screenshots/home-news.webp" alt="New releases from your artists and music news" width="100%"></p>
 <p align="center"><sub><b>News that knows your shelves.</b> Coming releases from your artists, then stories marked when they touch your wantlist, hearts or ratings.</sub></p>
 
 ## See the shape of it
@@ -171,15 +171,15 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 - **Genre map:** every genre as a bubble, bright if you've played it; click one to filter your library
 - **World map and globe:** where your music comes from; click a country to list it
 
-<p align="center"><img src="docs/screenshots/stats.png" alt="Library statistics with time to hear it all, never played and a listening clock" width="100%"></p>
+<p align="center"><img src="docs/screenshots/stats.webp" alt="Library statistics with time to hear it all, never played and a listening clock" width="100%"></p>
 <p align="center"><sub><b>Honest numbers.</b> How long it would take to hear everything, and what is still waiting.</sub></p>
 
-<p align="center"><img src="docs/screenshots/genre-map.png" alt="Genre bubble map with top genres and countries" width="100%"></p>
+<p align="center"><img src="docs/screenshots/genre-map.webp" alt="Genre bubble map with top genres and countries" width="100%"></p>
 <p align="center"><sub><b>Genre map.</b> The whole library at a glance.</sub></p>
 
 <table><tr>
-<td width="50%" valign="top"><img src="docs/screenshots/world-map.png" alt="Flat world map shaded by music per country" width="100%"><br><sub><b>Flat map.</b></sub></td>
-<td width="50%" valign="top"><img src="docs/screenshots/globe.png" alt="Globe shaded by music per country" width="100%"><br><sub><b>Globe.</b></sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/world-map.webp" alt="Flat world map shaded by music per country" width="100%"><br><sub><b>Flat map.</b></sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/globe.webp" alt="Globe shaded by music per country" width="100%"><br><sub><b>Globe.</b></sub></td>
 </tr></table>
 
 ## Always something on
@@ -189,15 +189,15 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 - **Internet Archive:** live recordings, 78s, netlabels and old-time radio
 - **Freesound:** search millions of sounds, see the licence, preview and download
 
-<p align="center"><img src="docs/screenshots/radio.png" alt="Internet radio with similar stations listed" width="100%"></p>
+<p align="center"><img src="docs/screenshots/radio.webp" alt="Internet radio with similar stations listed" width="100%"></p>
 <p align="center"><sub><b>Radio.</b> One station leads to the next.</sub></p>
 
-<p align="center"><img src="docs/screenshots/podcasts.png" alt="Grid of podcast subscriptions" width="75%"></p>
+<p align="center"><img src="docs/screenshots/podcasts.webp" alt="Grid of podcast subscriptions" width="75%"></p>
 <p align="center"><sub><b>Podcasts.</b> Your subscriptions, with what is waiting on each.</sub></p>
 
 <table><tr>
-<td width="50%" valign="top"><img src="docs/screenshots/internet-archive.png" alt="Internet Archive collections" width="100%"><br><sub><b>Internet Archive.</b> Millions of public and freely shared recordings.</sub></td>
-<td width="50%" valign="top"><img src="docs/screenshots/freesound.png" alt="Freesound search results" width="100%"><br><sub><b>Freesound.</b> Samples and field recordings, licence on every row.</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/internet-archive.webp" alt="Internet Archive collections" width="100%"><br><sub><b>Internet Archive.</b> Millions of public and freely shared recordings.</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/freesound.webp" alt="Freesound search results" width="100%"><br><sub><b>Freesound.</b> Samples and field recordings, licence on every row.</sub></td>
 </tr></table>
 
 ## Made for the keyboard
