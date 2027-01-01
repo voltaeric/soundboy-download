@@ -7,10 +7,10 @@
 <p align="center"><b>An audio first player that your collection has been waiting for.</b><br>
 For audiophiles, diggers, sound collectors and musicologists with a theoretical bent.</p>
 
-<p align="center">A cross-platform audio player for <b>Mac, Windows, Android &amp; iOS</b>.<br>
+<p align="center">A cross-platform audio player for <b>Mac, Windows, Linux, Android &amp; iOS</b>.<br>
 <sub>Phones play from the library on your computer: <a href="#soundboy-on-your-phone">see how to pair one</a>.</sub></p>
 
-<p align="center"><a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg"><b>⬇ Download Soundboy for Mac</b></a> &nbsp;·&nbsp; <a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy-Setup.exe"><b>⬇ Download Soundboy for Windows</b></a></p>
+<p align="center"><a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg"><b>⬇ Download Soundboy for Mac</b></a> &nbsp;·&nbsp; <a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy-Setup.exe"><b>⬇ Download Soundboy for Windows</b></a> &nbsp;·&nbsp; <a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.deb"><b>⬇ Download Soundboy for Linux</b></a></p>
 
 ---
 
@@ -44,7 +44,7 @@ Credits come with a free Discogs token, and are only as complete as what Discogs
 Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside whatever is playing, with the artists, albums and songs from your own library picked out to click. Find similar artists & recommendations fast, play previews and get linked quickly to Soundcloud, Bandcamp, Boomkat & Bleep.
 
 - **Built in Obsidian integration** Clip a whole article to your Obsidian vault
-- **Or just the good parts:** drag across text, hold ⌘ (Ctrl on Windows) to keep each highlight, then press **Clip highlights**
+- **Or just the good parts:** drag across text, hold ⌘ (Ctrl on Windows and Linux) to keep each highlight, then press **Clip highlights**
 - **Lyric lines** and news stories clip the same way
 - Notes are plain Markdown & saved locally.
 
@@ -140,7 +140,7 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 </tr></table>
 
 <p align="center"><img src="docs/screenshots/lyrics.webp" alt="Lyrics panel beside the song list" width="100%"></p>
-<p align="center"><sub><b>Lyrics.</b> A panel that slides out beside your library; ⌘-click (Ctrl-click on Windows) a line to keep it.</sub></p>
+<p align="center"><sub><b>Lyrics.</b> A panel that slides out beside your library; ⌘-click (Ctrl-click on Windows and Linux) a line to keep it.</sub></p>
 
 ## Dig deeper
 
@@ -202,13 +202,13 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 
 ## Made for the keyboard
 
-Space plays and pauses, ⌘F finds, ⌘D favourites, ⌘1 to ⌘9 jump between pages (on Windows, use Ctrl in place of ⌘). Every menu shortcut can be changed, and play, skip and volume work from any app, along with your media keys.
+Space plays and pauses, ⌘F finds, ⌘D favourites, ⌘1 to ⌘9 jump between pages (on Windows and Linux, use Ctrl in place of ⌘). Every menu shortcut can be changed, and play, skip and volume work from any app, along with your media keys.
 
 Some online features need your own account, key or token: see [Keys and sign-ins](#keys-and-sign-ins).
 
 ## Keys and sign-ins
 
-Playing your own files needs none of these. Add the ones you want in **Preferences → Services**, or one page at a time in the welcome wizard (**Help → Onboarding Wizard**). API keys, tokens and passwords are kept in the macOS Keychain, or in Windows Credential Manager on a PC.
+Playing your own files needs none of these. Add the ones you want in **Preferences → Services**, or one page at a time in the welcome wizard (**Help → Onboarding Wizard**). API keys, tokens and passwords are kept in the macOS Keychain, in Windows Credential Manager on a PC, or in KDE Wallet or GNOME Keyring on Linux.
 
 | Service | What it unlocks | What you need | Where to get it | Cost |
 |---|---|---|---|---|
@@ -252,6 +252,24 @@ On older Macs some things are off: TubeDigger needs macOS 10.15 or later, and me
 The installer isn't signed yet, so Windows may warn you the first time. Choose **More info**, then **Run anyway**.
 
 TubeDigger's video player uses Microsoft's WebView2 runtime, which Windows 11 normally has already. Exporting to AAC or Apple Lossless also needs [ffmpeg](https://ffmpeg.org): tick it in the installer, or skip it if you don't use those formats.
+
+### Linux
+
+This is an early Linux version. [Download `Soundboy.deb`](https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.deb) for **Ubuntu 24.04 or later** and systems built on it, such as KDE neon, on a 64-bit Intel or AMD computer. Open a terminal in the folder you saved it to and run:
+
+```
+sudo apt install ./Soundboy.deb
+```
+
+Soundboy then appears in your app menu. `sudo apt remove soundboy` takes it off again and leaves your library and settings in place.
+
+What to know before you try it:
+
+- It has been tried on Linux under Windows (WSL), not yet on a full Linux desktop. Media keys and shortcuts from other apps are untested.
+- TubeDigger's video player doesn't work, and VST3 plug-ins can't show their own windows yet.
+- Screen readers aren't supported yet.
+- Without KDE Wallet or GNOME Keyring, keys and sign-ins are forgotten when you close Soundboy.
+- Exporting to AAC or Apple Lossless needs ffmpeg: `sudo apt install ffmpeg`.
 
 This is an early build. Expect rough edges, and keep a backup of your music and library.
 
