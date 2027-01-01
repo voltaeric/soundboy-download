@@ -151,13 +151,13 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 - **News:** coming releases from your artists and stories from music feeds
 
 <p align="center"><img src="docs/screenshots/tubedigger.webp" alt="TubeDigger playing an obscure 1977 record with genre, style, year and view filters" width="100%"></p>
-<p align="center"><sub><b>TubeDigger.</b> Filter by genre, style, region, year and view count, press Shuffle, and keep what you love.</sub></p>
+<p align="center"><sub><b>TubeDigger.</b> A very cool way to dig through YouTube - find rare obscure records & recordings.</sub></p>
 
 <p align="center"><img src="docs/screenshots/bandcamp.webp" alt="Bandcamp purchases with the Discogs panel" width="100%"></p>
-<p align="center"><sub><b>Bandcamp.</b> Your collection, marked when it is already on your computer.</sub></p>
+<p align="center"><sub><b>Bandcamp Integration.</b> Get News, Listen to your collection & your wishlist.</sub></p>
 
 <p align="center"><img src="docs/screenshots/soundcloud.webp" alt="SoundCloud tracks from followed accounts with a Wikipedia panel" width="100%"></p>
-<p align="center"><sub><b>SoundCloud.</b> New from people you follow, with the label’s story alongside.</sub></p>
+<p align="center"><sub><b>SoundCloud.</b> Your likes, Playlists, New music from people you follow, with the label’s story alongside.</sub></p>
 
 <p align="center"><img src="docs/screenshots/wantlist.webp" alt="Wantlist with release dates and Bandcamp wishlist items" width="100%"></p>
 <p align="center"><sub><b>Wantlist.</b> Coming, out now, or still to find.</sub></p>
@@ -190,10 +190,10 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 - **Freesound:** search millions of sounds, see the licence, preview and download
 
 <p align="center"><img src="docs/screenshots/radio.webp" alt="Internet radio with similar stations listed" width="100%"></p>
-<p align="center"><sub><b>Radio.</b> One station leads to the next.</sub></p>
+<p align="center"><sub><b>Radio.</b> Easy to discover online Radio stations.</sub></p>
 
 <p align="center"><img src="docs/screenshots/podcasts.webp" alt="Grid of podcast subscriptions" width="75%"></p>
-<p align="center"><sub><b>Podcasts.</b> Your subscriptions, with what is waiting on each.</sub></p>
+<p align="center"><sub><b>Podcasts.</b> All of your subscribed podcasts, and discover more.</sub></p>
 
 <table><tr>
 <td width="50%" valign="top"><img src="docs/screenshots/internet-archive.webp" alt="Internet Archive collections" width="100%"><br><sub><b>Internet Archive.</b> Millions of public and freely shared recordings.</sub></td>
