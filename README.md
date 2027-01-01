@@ -266,6 +266,7 @@ Soundboy then appears in your app menu. `sudo apt remove soundboy` takes it off 
 What to know before you try it:
 
 - It has been tried on Linux under Windows (WSL), not yet on a full Linux desktop. Media keys and shortcuts from other apps are untested.
+- If Soundboy says "No audio output", quit it and open it again. This can happen when it starts before the system's sound is ready.
 - TubeDigger's video player doesn't work, and VST3 plug-ins can't show their own windows yet.
 - Screen readers aren't supported yet.
 - Without KDE Wallet or GNOME Keyring, keys and sign-ins are forgotten when you close Soundboy.
