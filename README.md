@@ -14,8 +14,6 @@ For audiophiles, diggers, sound collectors and musicologists with a theoretical 
 I've spent years collecting music in both physical and digital forms. Sampling, field recording, recording in my studio, mixing and producing music and over the years, I have built up a colossal library of sounds. Soundboy is my solution to helping me better know my immense music collection. With automated organisational tools that help me explore who wrote it, who mixed it, where it was mastered, and which records on my shelves are quietly related.
 And working across different operating systems Soundboy is also my solution to being able to access & manage my collection seamlessly.
 
-Soundboy is very much inspired by Swinsian, iTunes V10 & Musicat.
-
 Soundboy is mainly a local first player. It does not stream from Spotify, Tidal & most other services.
 
 <p align="center"><img src="docs/screenshots/home.png" alt="Home page with recently played and recently added music" width="100%"></p>
