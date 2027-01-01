@@ -71,6 +71,30 @@ Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside wh
 <p align="center"><img src="docs/screenshots/recording.png" alt="Recording while the loop plays" width="60%"></p>
 <p align="center"><sub><b>Catch it.</b> One red button records what is playing, loop and all.</sub></p>
 
+## Soundboy on your phone
+
+Scan a QR code and your phone plays from the library on your computer. There is no app store involved: Soundboy serves its own web app, which you can add to your home screen.
+
+- **Your library on the go:** playlists, artists, albums, search, favourites, radio, podcasts and audiobooks
+- **Offline:** save playlists and podcast episodes to the phone, and they play without a connection
+- **Hearts, ratings and plays go both ways.** Changes made while the computer is out of reach are sent later
+- **Lyrics, waveform tools, TubeDigger, SoundCloud and Bandcamp** work there too, using the sign-ins on your computer
+
+<table><tr>
+<td width="33%" valign="top"><img src="docs/screenshots/phone-pairing.png" alt="Soundboy's Devices settings with a pairing code and a QR code" width="100%"><br><sub><b>Pair.</b> Scan the code in Soundboy's settings. (The one pictured is an example.)</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/phone-playlists.jpg" alt="Playlists shown as covers on a phone" width="100%"><br><sub><b>Browse.</b> Your playlists, with covers from the songs in them.</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/phone-player.jpg" alt="The phone player with meters, scope, rolling view and spectrum" width="100%"><br><sub><b>Play.</b> Meters, scope and spectrum, in your pocket.</sub></td>
+</tr></table>
+
+**To pair a phone**
+
+1. Install [Tailscale](https://tailscale.com/download) on your computer and your phone, and sign in to the same account on both. It is a private network between your own devices.
+2. In Soundboy, open **Preferences → Devices** and tick **Let my phone play from this library**.
+3. The first time, Soundboy shows a one-line command. Copy it into Terminal (or PowerShell on Windows) and run it once. A QR code then appears.
+4. Scan the code with your phone's camera and tap **Pair this phone**.
+
+Your computer has to be on, with Soundboy open, for the phone to stream from it. What you saved to the phone plays either way. Only paired phones can connect, and a pairing code stops working three minutes after it leaves the screen, so don't share a picture of one while it is showing. So far this has been used on Android; iPhones are untested.
+
 ## A library built for collectors
 
 - A fast song table with the columns you choose, a Genre / Artist / Album browser and an album art grid
@@ -81,8 +105,10 @@ Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside wh
 - **Watched folders** and a **monthly intake** that files new music into dated folders, with undo
 - **Locate File** finds moved music, and fixes the rest of the list with it
 - Import from Swinsian, iTunes, Music or playlist files; export your library and playlists
+- **BPM and key:** Soundboy listens to your songs and fills in what the tags don't say, with a slower, more careful BPM check for the ones that matter. Nothing is written to your files unless you ask
+- **Columns you can drag** into any order and width, in every list
 - Convert audio to other formats
-- **Back up and restore** your library data and settings
+- **Automatic backups** of your library data and settings while Soundboy is open, and one before each new version first opens your library
 
 <p align="center"><img src="docs/screenshots/library-meters.png" alt="Library with album art grid, level meters and the Wikipedia panel" width="100%"></p>
 <p align="center"><sub><b>The library.</b> Album art grid and song table, level meters on top, and the artist’s Wikipedia page with mentions from your own collection.</sub></p>
@@ -206,7 +232,7 @@ Last.fm scrobbling, YouTube playlist import and slskd have not yet been checked 
 
 ## Download
 
-This is version 0.2.1. A new install opens on a welcome wizard that brings in your library or music folders, then walks through the services above, all of them optional.
+This is version 0.3.0. A new install opens on a welcome wizard that asks where Soundboy should save things (Music, Documents or a folder you pick), brings in your library or music folders, then walks through the services above, all of them optional.
 
 ### Mac
 
