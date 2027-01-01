@@ -113,6 +113,9 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 - Convert audio to other formats
 - **Automatic backups** of your library data and settings while Soundboy is open, and one before each new version first opens your library
 
+<p align="center"><img src="docs/screenshots/bpm-key.webp" alt="BPM and Key window over a song list with BPM and Key columns" width="100%"></p>
+<p align="center"><sub><b>BPM and key.</b> Listen to a few songs or the whole library, check a guess by ear, or tap the tempo yourself.</sub></p>
+
 <p align="center"><img src="docs/screenshots/library-meters.webp" alt="Library with album art grid, level meters and the Wikipedia panel" width="100%"></p>
 <p align="center"><sub><b>The library.</b> Album art grid and song table, level meters on top, and the artist’s Wikipedia page with mentions from your own collection.</sub></p>
 
