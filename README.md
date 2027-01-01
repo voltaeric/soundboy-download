@@ -235,7 +235,7 @@ Last.fm scrobbling, YouTube playlist import and slskd have not yet been checked 
 
 ## Download
 
-This is version 0.3.0. A new install opens on a welcome wizard that asks where Soundboy should save things (Music, Documents or a folder you pick), brings in your library or music folders, then walks through the services above, all of them optional.
+This is version 0.4.0. A new install opens on a welcome wizard that asks where Soundboy should save things (Music, Documents or a folder you pick), brings in your library or music folders, then walks through the services above, all of them optional.
 
 ### Mac
 
