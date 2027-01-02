@@ -10,7 +10,7 @@ For audiophiles, diggers, sound collectors and musicologists with a theoretical 
 <p align="center">A cross-platform audio player built with Rust for <b>Mac, Windows, Linux, Android &amp; iOS</b>.<br>
 <sub>Phones play from the library on your computer: <a href="#soundboy-on-your-phone">see how to pair one</a>.</sub></p>
 
-<p align="center"><a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg"><b>⬇ Download Soundboy for Mac</b></a> &nbsp;·&nbsp; <a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy-Setup.exe"><b>⬇ Download Soundboy for Windows</b></a> &nbsp;·&nbsp; <a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.deb"><b>⬇ Download Soundboy for Linux</b></a></p>
+<p align="center"><a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg"><b>⬇ Download Soundboy for Mac</b></a> &nbsp;·&nbsp; <a href="https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy-Setup.exe"><b>⬇ Download Soundboy for Windows</b></a> &nbsp;·&nbsp; <a href="https://github.com/voltaeric/soundboy-download/releases/download/v0.4.0/Soundboy.deb"><b>⬇ Download Soundboy for Linux</b></a></p>
 
 ---
 
@@ -262,7 +262,7 @@ Last.fm scrobbling, YouTube playlist import and slskd have not yet been checked 
 
 ## Download
 
-This is version 0.4.0. A new install opens on a welcome wizard that asks where Soundboy should save things (Music, Documents or a folder you pick), brings in your library or music folders, then walks through the services above, all of them optional.
+This is version 0.4.2 for Mac and Windows; Linux is still 0.4.0. A new install opens on a welcome wizard that asks where Soundboy should save things (Music, Documents or a folder you pick), brings in your library or music folders, then walks through the services above, all of them optional.
 
 ### Updating from 0.4.0 (Mac and Windows)
 
@@ -286,7 +286,7 @@ TubeDigger's video player uses Microsoft's WebView2 runtime, which Windows 11 no
 
 ### Linux
 
-This is an early Linux version. [Download `Soundboy.deb`](https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.deb) for **Ubuntu 24.04 or later** and systems built on it, such as KDE neon, on a 64-bit Intel or AMD computer. Open a terminal in the folder you saved it to and run:
+This is an early Linux version. [Download `Soundboy.deb`](https://github.com/voltaeric/soundboy-download/releases/download/v0.4.0/Soundboy.deb) for **Ubuntu 24.04 or later** and systems built on it, such as KDE neon, on a 64-bit Intel or AMD computer. Open a terminal in the folder you saved it to and run:
 
 ```
 sudo apt install ./Soundboy.deb
