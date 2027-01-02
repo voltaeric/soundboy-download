@@ -76,7 +76,9 @@ Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside wh
 
 ## For DJs
 
-Nobody enjoys just listening to music in DJ software. Organise your tracks in Soundboy instead: listen, build set lists and set cue points as you go, without opening Traktor or rekordbox and without their pop-ups and ads. When it is time to play, your playlists are ready for them.
+Nobody enjoys just listening to music in DJ software. 
+So, organise your tracks in Soundboy instead: listen, build set lists and set cue points as you go, without opening Traktor or rekordbox and without their pop-ups and ads. 
+When it is time to play, your playlists are ready for them.
 
 - **Prep view:** a needle over a sliding wave, eight cue pads, loops and a beat grid with snapping. You hear the song while you drag it
 - **Cue points rekordbox can read:** the cues, loops and beat grids you set here go into the library file Soundboy keeps for rekordbox, along with your playlists and folders
