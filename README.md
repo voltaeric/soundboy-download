@@ -121,7 +121,6 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 
 - A fast song table with the columns you choose, a Genre / Artist / Album browser and an album art grid
 - **Smart playlists** with rules on tags, plays, rating, country, dates, favourites and folder; playlist folders, pins, colours and icons
-- **Favourites** in eight colours with your own symbols, filtered by source, colour and symbol, including Bandcamp tracks, podcast episodes and sounds; plus half-star ratings
 - **Tag tools:** edit one song or many, find and replace with a preview, repair and complete tags
 - **Find Duplicates:** the same file listed twice, identical files, or the same song in different files. You choose what stays; playlists, plays, ratings and hearts move with it, and no file is deleted or moved
 - **Your files stay put.** Songs are added where they are, and you can tell Soundboy never to write to them
@@ -141,6 +140,18 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 
 <p align="center"><img src="docs/screenshots/library-meters.webp" alt="Library with album art grid, level meters and the Wikipedia panel" width="100%"></p>
 <p align="center"><sub><b>The library.</b> Album art grid and song table, level meters on top, and the artist’s Wikipedia page with mentions from your own collection.</sub></p>
+
+## More than one kind of favourite
+
+One heart doesn't help much when songs are favourites in different ways: the one that fills a floor, the one that closes the night, the one you want to sample. So a favourite in Soundboy can say more, and you can set it on the go: **stars** for how much you like a song, a **symbol** for why you kept it and a **colour** for when you would play it.
+
+- **23 symbols** in four groups (energy and flow, collecting, recording and sound, personal) and **eight colours**. A song can carry several symbols
+- **Right-click the heart** to choose, or press **1** to **8** on a chosen song for the first eight symbols
+- **Make them yours:** rename symbols and colours, and hide the ones you don't use
+- **Find them again:** save a colour and symbol as a smart playlist, or filter the Favourites page by source, colour and symbol. It includes Bandcamp tracks, podcast episodes and sounds
+
+<p align="center"><img src="docs/screenshots/favourite-menu.webp" alt="The favourites menu with a row of eight heart colours and symbols in four groups" width="70%"></p>
+<p align="center"><sub><b>Right-click the heart.</b> Pick a colour, then as many symbols as fit the song.</sub></p>
 
 <p align="center"><img src="docs/screenshots/favourites.webp" alt="Favourites page with rows of switches for source, colour and symbol above the song list" width="100%"></p>
 <p align="center"><sub><b>Favourites.</b> Narrow them by where they came from, by colour or by symbol.</sub></p>
