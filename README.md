@@ -76,13 +76,16 @@ Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside wh
 
 ## For DJs
 
-- **Prep view:** a needle over a sliding wave, eight cue pads, loops and a beat grid with snapping. You hear the song while you drag it
-- **Export** any marked part or loop to its own file
-- **Traktor:** see its cue points, loops and grids in Soundboy, and send yours to it. You see a list first, Traktor must be closed, and a dated copy of its collection is kept
-- **rekordbox:** read cue points from a rekordbox export
-- **Your playlists in both:** Soundboy keeps library files for Traktor and rekordbox up to date, and one button sets either program up to read its file
+Nobody enjoys just listening to music in DJ software. Organise your tracks in Soundboy instead: listen, build set lists and set cue points as you go, without opening Traktor or rekordbox and without their pop-ups and ads. When it is time to play, your playlists are ready for them.
 
-These are in the Mac and Windows versions. Traktor and rekordbox don't run on Linux.
+- **Prep view:** a needle over a sliding wave, eight cue pads, loops and a beat grid with snapping. You hear the song while you drag it
+- **Cue points rekordbox can read:** the cues, loops and beat grids you set here go into the library file Soundboy keeps for rekordbox, along with your playlists and folders
+- **Into rekordbox:** reload **rekordbox xml** in its tree, then choose **Import Playlist**. For new cue points on songs you already imported, choose **Import To Collection**. The final export to USB is still done in rekordbox
+- **Into Traktor:** your playlists show under iTunes in its browser. Soundboy can also add your cue points and loops to songs Traktor already has, on free buttons only. Traktor must be closed, you see a list first, and a dated copy of its collection is kept. You still play your set in Traktor
+- **Bring cues with you:** see Traktor's cue points, loops and grids in Soundboy, and read cue points from a rekordbox export
+- **Export** any marked part or loop to its own file
+
+To start, switch on the library file for either program under **Preferences → DJ software**; one button sets the program up to read it. This is in the Mac and Windows versions. Traktor and rekordbox don't run on Linux.
 
 <p align="center"><img src="docs/screenshots/prep-view.webp" alt="Prep view with an overview of the song, a zoomed waveform with a beat grid, and eight cue pads" width="100%"></p>
 <p align="center"><sub><b>Prep view.</b> Three cue points set, the beat grid over the wave, five pads still free.</sub></p>
