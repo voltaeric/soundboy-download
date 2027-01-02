@@ -74,6 +74,19 @@ Quick access to Wikipedia, Discogs, Deezer, Last.fm & Musicbrainz sits beside wh
 <p align="center"><img src="docs/screenshots/recording.webp" alt="Recording while the loop plays" width="60%"></p>
 <p align="center"><sub><b>Catch it.</b> One red button records what is playing, loop and all.</sub></p>
 
+## For DJs
+
+- **Prep view:** a needle over a sliding wave, eight cue pads, loops and a beat grid with snapping. You hear the song while you drag it
+- **Export** any marked part or loop to its own file
+- **Traktor:** see its cue points, loops and grids in Soundboy, and send yours to it. You see a list first, Traktor must be closed, and a dated copy of its collection is kept
+- **rekordbox:** read cue points from a rekordbox export
+- **Your playlists in both:** Soundboy keeps library files for Traktor and rekordbox up to date, and one button sets either program up to read its file
+
+These are in the Mac and Windows versions. Traktor and rekordbox don't run on Linux.
+
+<p align="center"><img src="docs/screenshots/prep-view.webp" alt="Prep view with an overview of the song, a zoomed waveform with a beat grid, and eight cue pads" width="100%"></p>
+<p align="center"><sub><b>Prep view.</b> Three cue points set, the beat grid over the wave, five pads still free.</sub></p>
+
 ## Soundboy on your phone
 
 Scan a QR code and your phone plays from the library on your computer. There is no app store involved: Soundboy serves its own web app, which you can add to your home screen.
@@ -82,6 +95,7 @@ Scan a QR code and your phone plays from the library on your computer. There is 
 - **Offline:** save playlists and podcast episodes to the phone, and they play without a connection
 - **Hearts, ratings and plays go both ways.** Changes made while the computer is out of reach are sent later
 - **Lyrics, waveform tools, TubeDigger, SoundCloud and Bandcamp** work there too, using the sign-ins on your computer
+- **Search from any page**, and pick an accent colour in the phone's settings
 
 <table><tr>
 <td width="33%" valign="top"><img src="docs/screenshots/phone-pairing.webp" alt="Soundboy's Devices settings with a pairing code and a QR code" width="100%"><br><sub><b>Pair.</b> Scan the code in Soundboy's settings. (The one pictured is an example.)</sub></td>
@@ -102,11 +116,15 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 
 - A fast song table with the columns you choose, a Genre / Artist / Album browser and an album art grid
 - **Smart playlists** with rules on tags, plays, rating, country, dates, favourites and folder; playlist folders, pins, colours and icons
-- **Favourites** in eight colours with your own symbols, plus half-star ratings
-- **Tag tools:** edit one song or many, find and replace with a preview, find duplicates, repair and complete tags
+- **Favourites** in eight colours with your own symbols, filtered by source, colour and symbol, including Bandcamp tracks, podcast episodes and sounds; plus half-star ratings
+- **Tag tools:** edit one song or many, find and replace with a preview, repair and complete tags
+- **Find Duplicates:** the same file listed twice, identical files, or the same song in different files. You choose what stays; playlists, plays, ratings and hearts move with it, and no file is deleted or moved
 - **Your files stay put.** Songs are added where they are, and you can tell Soundboy never to write to them
 - **Watched folders** and a **monthly intake** that files new music into dated folders, with undo
 - **Locate File** finds moved music, and fixes the rest of the list with it
+- **Check Library Files** finds missing songs, searches a folder for them and relinks them after showing you what it found. It can be undone
+- **Gather Files** copies a playlist's songs into one folder with a playlist file, or moves them if you ask
+- Compilations show as one album, and capitals or stray spaces no longer split one
 - Import from Swinsian, iTunes, Music or playlist files; export your library and playlists
 - **BPM and key:** Soundboy listens to your songs and fills in what the tags don't say, with a slower, more careful BPM check for the ones that matter. Nothing is written to your files unless you ask
 - **Columns you can drag** into any order and width, in every list
@@ -119,6 +137,9 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 <p align="center"><img src="docs/screenshots/library-meters.webp" alt="Library with album art grid, level meters and the Wikipedia panel" width="100%"></p>
 <p align="center"><sub><b>The library.</b> Album art grid and song table, level meters on top, and the artist’s Wikipedia page with mentions from your own collection.</sub></p>
 
+<p align="center"><img src="docs/screenshots/favourites.webp" alt="Favourites page with rows of switches for source, colour and symbol above the song list" width="100%"></p>
+<p align="center"><sub><b>Favourites.</b> Narrow them by where they came from, by colour or by symbol.</sub></p>
+
 ## Shelves for everything else
 
 - **Audiobooks** as a shelf of covers that remembers where you stopped
@@ -130,6 +151,9 @@ Your computer has to be on, with Soundboy open, for the phone to stream from it.
 
 <p align="center"><img src="docs/screenshots/audiobooks.webp" alt="Audiobooks as a shelf of covers" width="75%"></p>
 <p align="center"><sub><b>Audiobooks.</b> Covers, part counts and running time, as a shelf or a list.</sub></p>
+
+<p align="center"><img src="docs/screenshots/my-sounds.webp" alt="My Sounds page with a folder tree beside a grid of waveforms" width="100%"></p>
+<p align="center"><sub><b>My Sounds.</b> A sample collection by folder, with a waveform on every file.</sub></p>
 
 ## Liner notes, everywhere
 
@@ -240,6 +264,10 @@ Last.fm scrobbling, YouTube playlist import and slskd have not yet been checked 
 
 This is version 0.4.0. A new install opens on a welcome wizard that asks where Soundboy should save things (Music, Documents or a folder you pick), brings in your library or music folders, then walks through the services above, all of them optional.
 
+### Updating from 0.4.0 (Mac and Windows)
+
+0.4.2 keeps your library and listening history in a new file, `soundboy.db`. The first time it opens, it backs up your library and then copies it across. Your old `library.json` and `history.json` stay where they are, but nothing updates them any more, and 0.4.0 can't read the new file. To go back and keep what you changed since: in 0.4.2, open **Preferences → General**, press **Write library.json now**, quit, and then install 0.4.0.
+
 ### Mac
 
 [Download `Soundboy.dmg`](https://github.com/voltaeric/soundboy-download/releases/latest/download/Soundboy.dmg), open it and drag Soundboy to Applications. One download works on both kinds of Mac: **Apple Silicon** (M1 or later) with macOS 11 or later, and **Intel** with macOS 10.12 Sierra or later.
@@ -279,3 +307,5 @@ This is an early build. Expect rough edges, and keep a backup of your music and 
 ## Licence
 
 All rights reserved. Third-party libraries keep their own licences.
+
+Product names and logos belong to their owners. Soundboy is not affiliated with or endorsed by any of them.
