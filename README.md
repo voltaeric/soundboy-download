@@ -90,9 +90,6 @@ To start, switch on the library file for either program under **Preferences → 
 <p align="center"><img src="docs/screenshots/prep-cues.webp" alt="Prep view with cue points and loops on the eight pads, under the waveform" width="100%"></p>
 <p align="center"><sub>Set cue points that snap to grid, cue loop points that can be read in Rekordbox &amp; Traktor. Serato coming soon.</sub></p>
 
-<p align="center"><img src="docs/screenshots/prep-view.webp" alt="Prep view with an overview of the song, a zoomed waveform with a beat grid, and eight cue pads" width="100%"></p>
-<p align="center"><sub><b>Prep view.</b> Three cue points set, the beat grid over the wave, five pads still free.</sub></p>
-
 ## Soundboy on your phone
 
 Scan a QR code and your phone plays from the library on your computer. There is no app store involved: Soundboy serves its own web app, which you can add to your home screen.
